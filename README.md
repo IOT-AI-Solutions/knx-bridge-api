@@ -23,7 +23,6 @@ pip install -r requirements/requirements.txt
 export CONFIG_FILE=config/config.yml
 python -m venv .venv && source .venv/bin/activate
 pip install -e .
-export CONFIG_FILE=config/config.yml
 uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
 ```
 
