@@ -1,0 +1,26 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "knx-bridge"
+version = "0.3.1"
+description = "Simple FastAPI → KNX bridge for binary devices (procedural)"
+authors = [{ name = "Your Name" }]
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.30.0",
+  "xknx>=3.8.0",
+  "pydantic>=2.7.0",
+  "PyYAML>=6.0.1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+
+[tool.black]
+line-length = 100
+
+[tool.ruff]
+line-length = 100

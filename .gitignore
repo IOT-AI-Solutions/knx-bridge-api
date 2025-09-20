@@ -1,0 +1,10 @@
+.env/
+config.yml
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.log
+*.egg-info/

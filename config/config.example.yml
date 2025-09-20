@@ -1,0 +1,27 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# knx-bridge/config/config.example.yml
+# ─────────────────────────────────────────────────────────────────────────────
+# Copy to config/config.yml and adjust values
+
+knx:
+  mode: tunneling # or "routing"
+  host: 192.168.1.50 # your KNX/IP interface
+  port: 3671 # default KNXnet/IP tunneling port
+  # local_ip: 192.168.1.20  # optional, your host IP (needed if multiple NICs)
+  route_back: true # <— important for NAT
+
+api:
+  host: 0.0.0.0
+  port: 8000
+  api_key: "change-me" # set to null if you want no auth
+
+devices:
+  living_room_light:
+    ga_switch: "0/4/0" # command (write)
+    ga_status: "0/4/1" # feedback (read)
+    dpt: "1.001"
+    readable: true
+    writable: true
+  hallway_light:
+    ga: "1/0/2"
+    dpt: "1.001"
